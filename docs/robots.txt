@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /shards/
+Disallow: /docs/shards/
+Disallow: /leizzi/shards/
+Disallow: /leizzi/docs/shards/

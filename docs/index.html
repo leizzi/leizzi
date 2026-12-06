@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; font-src 'none'; object-src 'none'; media-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>leizzi // $TOKEN Quant Terminal</title>
+  <link rel="stylesheet" href="./style.css" integrity="sha384-YP0SMpFddmDCFZTyJAvw3BhuqFkzij0H9o2ZDxt4XY96oAcELh1VAfUKS84thYjv" />
+</head>
+<body>
+  <div class="shell pz-protected" id="app-shell">
+    <header class="topbar pz-noselect" data-prose="1">
+      <div class="brand-block">
+        <div class="brand-row">
+          <span class="pulse-dot"></span>
+          <h1 class="brand-title">leizzi <span class="brand-sep">//</span> <span class="brand-pair">$TOKEN / IDX</span></h1>
+          <span class="sync-pill" id="sync-badge">SYNC --</span>
+        </div>
+        <p class="brand-sub">Exploring agentic systems, post-training evaluation harnesses, and small developer toys.</p>
+      </div>
+      <div class="top-actions">
+        <button class="btn-chip" id="unit-toggle" type="button" title="Toggle compact vs exact integers">FMT: COMPACT</button>
+        <button class="btn-chip" id="theme-toggle" type="button" title="Switch dark/light theme">THEME: DARK</button>
+        <a class="btn-chip link-chip" href="https://github.com/leizzi" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+      </div>
+    </header>
+
+    <section class="terminal-grid">
+      <div class="card chart-card pz-unit pz-noselect" data-prose="1">
+        <div class="chart-toolbar">
+          <div class="tf-group" role="tablist" aria-label="Timeframe">
+            <button class="tf-btn active" data-days="7" type="button">7D · 1D</button>
+          </div>
+          <div class="ind-group" aria-label="Indicators">
+            <button class="ind-btn active" data-ind="ma3" type="button"><span class="dot ma3-dot"></span>MA(3)</button>
+            <button class="ind-btn active" data-ind="ma5" type="button"><span class="dot ma5-dot"></span>MA(5)</button>
+            <button class="ind-btn active" data-ind="boll" type="button"><span class="dot boll-dot"></span>BOLL</button>
+            <button class="ind-btn active" data-ind="cache" type="button"><span class="dot cache-dot"></span>CACHE%</button>
+          </div>
+        </div>
+
+        <div class="ohlc-bar" id="ohlc-bar">
+          <span class="ohlc-date" id="hud-date">--</span>
+          <span>O <b id="hud-o">--</b></span>
+          <span>H <b id="hud-h">--</b></span>
+          <span>L <b id="hud-l">--</b></span>
+          <span>C <b id="hud-c">--</b></span>
+          <span id="hud-chg" class="chg-bull">--</span>
+          <span class="hud-sep">|</span>
+          <span>HIT <b id="hud-hit">--</b></span>
+        </div>
+
+        <div class="canvas-wrap" id="kline-wrap">
+          <canvas id="kline-canvas"></canvas>
+          <div class="floating-tip hidden" id="kline-tooltip"></div>
+        </div>
+      </div>
+
+      <aside class="side-stack">
+        <div class="card kpi-card pz-unit pz-noselect" data-prose="1">
+          <div class="card-head">
+            <span class="sec-label">ALL-TIME CUMULATIVE</span>
+            <span class="mini-tag" id="sessions-tag">-- SESSIONS</span>
+          </div>
+          <div class="hero-counter" id="hero-total" title="Click to toggle exact digits">0</div>
+          <div class="hero-exact" id="hero-exact">0 tokens</div>
+          <div class="hero-flow" id="window-flow">7D: --</div>
+        </div>
+
+        <div class="card depth-card pz-unit pz-noselect" data-prose="1">
+          <div class="card-head">
+            <span class="sec-label">CONTEXT DEPTH</span>
+            <span class="hit-badge" id="global-hit-badge">--% HIT</span>
+          </div>
+          <div class="depth-list" id="depth-list"></div>
+          <div class="depth-foot" id="input-window-foot">Input Window: --</div>
+        </div>
+
+        <div class="card venue-card pz-unit pz-noselect" data-prose="1">
+          <div class="card-head">
+            <span class="sec-label">MODEL BREAKDOWN</span>
+            <span class="mini-tag" id="turns-tag">-- TURNS</span>
+          </div>
+          <div class="venue-bar" id="venue-bar"></div>
+          <div class="venue-list" id="venue-list"></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card portfolio-card pz-unit pz-noselect" id="temporal-section" data-prose="1">
+      <div class="portfolio-head">
+        <div class="pf-title-group">
+          <span class="pf-bar-mark mark-bull"></span>
+          <span class="pf-title">WORKING TIME</span>
+          <span class="pf-sub">· LAST 7 DAYS</span>
+        </div>
+        <span class="hit-badge" id="streak-badge">--D STREAK</span>
+      </div>
+      <div class="wt-grid">
+        <div class="wt-kpis" id="temporal-kpis"></div>
+        <div class="t-subbox">
+          <div class="sec-label">7D DAILY HOURS</div>
+          <div class="bar7-row" id="bar7-row"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card portfolio-card pz-unit pz-noselect" data-prose="1">
+      <div class="portfolio-head">
+        <div class="pf-title-group">
+          <span class="pf-bar-mark"></span>
+          <span class="pf-title">PORTFOLIO // TOPIC WEIGHTS</span>
+          <span class="pf-sub">· DYNAMIC R&amp;D MIX</span>
+        </div>
+        <span class="sync-pill" id="tracks-badge">-- TRACKS · 100%</span>
+      </div>
+      <div class="portfolio-pulse hidden" id="portfolio-pulse"></div>
+      <div class="portfolio-grid">
+        <div class="donut-box">
+          <canvas id="donut-canvas"></canvas>
+        </div>
+        <div class="topic-list" id="topic-list"></div>
+      </div>
+    </section>
+
+    <section class="card portfolio-card pz-unit pz-noselect hidden" id="dispatches-section" data-prose="1">
+      <div class="portfolio-head">
+        <div class="pf-title-group">
+          <span class="pf-bar-mark mark-bull"></span>
+          <span class="pf-title">DISPATCHES // PROTECTED NOTES</span>
+          <span class="pf-sub">· WOFF2 CIPHER + POW GATED</span>
+        </div>
+        <span class="sync-pill" id="dispatches-badge">0 NOTES</span>
+      </div>
+      <div class="dispatch-list" id="dispatches-list"></div>
+    </section>
+
+    <a class="archive-ref-link" href="./shards/index.html" rel="nofollow" tabindex="-1" aria-hidden="true">telemetry-shard-index</a>
+  </div>
+
+  <script src="./shield.js" integrity="sha384-j3mUSqHdr9UxKEbQKnOVtCe0njJS9DUwAYX00SZiSsoLMahEgJTYbYqD1fwWT6rp"></script>
+  <script src="./telemetry.js" integrity="sha384-+RCRYW1+Ns5sSrf5ihnXdJnCuQWHatuQWYTO0bXS3ZBrYaU7N53P4y9+SaVwdOep"></script>
+  <script src="./app.js" integrity="sha384-RC7IKgULE6QGxQLL+IPXc2+jVtY349m5b46Gks6Pzp5Sk7TB7wct3JSoT9FGky8T"></script>
+</body>
+</html>
