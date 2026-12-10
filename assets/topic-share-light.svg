@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="370" viewBox="0 0 840 370" fill="none" role="img" aria-label="Topic Allocation">
+  <style>
+    .pair { font: 700 12.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; letter-spacing: 0.5px; fill: #0f172a; }
+    .sub { font: 500 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #64748b; }
+    .label { font: 600 9.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 0.8px; fill: #475569; }
+    .ticker { font: 700 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .topic { font: 500 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .pct { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #0f172a; }
+    .center-big { font: 700 21px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #0f172a; }
+    .axis { font: 600 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #475569; }
+    .hl-badge { font: 700 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.5px; fill: #ffffff; }
+    .hl-text { font: 600 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0f172a; }
+  </style>
+
+  <rect x="1" y="1" width="838" height="368" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="2" y="2" width="836" height="42" rx="11" fill="#f8fafc" />
+  <line x1="1" y1="44" x2="839" y2="44" stroke="#e2e8f0" />
+
+  <!-- Header -->
+  <rect x="20" y="17" width="8" height="12" rx="2" fill="#0284c7" />
+  <text x="36" y="27"><tspan class="pair">PORTFOLIO // TOPIC WEIGHTS</tspan><tspan class="sub" dx="10">· DYNAMIC R&amp;D MIX</tspan></text>
+  <rect x="682" y="12" width="138" height="22" rx="5" fill="#f1f5f9" stroke="#cbd5e1" />
+  <text x="751" y="27" text-anchor="middle" class="axis">7 TRACKS · 100%</text>
+  <rect x="22" y="54" width="796" height="28" rx="7" fill="#d1fae5" stroke="#6ee7b7" />
+  <rect x="30" y="60" width="66" height="16" rx="4" fill="#059669" />
+  <text x="63" y="71.5" text-anchor="middle" class="hl-badge">HIGHLIGHT</text>
+  <text x="106" y="72" class="hl-text">Active R&amp;D focus: Cross-Domain Applied AI ($XDOM) · Self-Evolving / RSI Systems ($RSIX) · +4 active tracks</text>
+
+  <!-- Left: Allocation Donut -->
+  <rect x="22" y="94" width="242" height="260" rx="10" fill="#f8fafc" stroke="#cbd5e1" />
+  <path d="M 144.63 152.02 A 72.00 72.00 0 0 1 210.53 248.98 L 183.52 238.99 A 43.20 43.20 0 0 0 143.98 180.81 Z" fill="#0284c7" />
+  <path d="M 209.33 252.02 A 72.00 72.00 0 0 1 98.38 280.50 L 116.23 257.90 A 43.20 43.20 0 0 0 182.80 240.81 Z" fill="#059669" />
+  <path d="M 95.86 278.42 A 72.00 72.00 0 0 1 73.69 243.48 L 101.41 235.69 A 43.20 43.20 0 0 0 114.72 256.65 Z" fill="#d97706" />
+  <path d="M 72.87 240.32 A 72.00 72.00 0 0 1 74.04 203.31 L 101.62 211.59 A 43.20 43.20 0 0 0 100.92 233.79 Z" fill="#7c3aed" />
+  <path d="M 75.05 200.20 A 72.00 72.00 0 0 1 92.53 172.65 L 112.72 193.19 A 43.20 43.20 0 0 0 102.23 209.72 Z" fill="#e11d48" />
+  <path d="M 94.92 170.41 A 72.00 72.00 0 0 1 114.98 157.67 L 126.19 184.20 A 43.20 43.20 0 0 0 114.15 191.85 Z" fill="#0d9488" />
+  <path d="M 118.02 156.47 A 72.00 72.00 0 0 1 141.37 152.02 L 142.02 180.81 A 43.20 43.20 0 0 0 128.01 183.48 Z" fill="#4f46e5" />
+  <text x="143.0" y="226.0" text-anchor="middle" class="center-big">100%</text>
+  <text x="143.0" y="241.0" text-anchor="middle" class="label">WEIGHT</text>
+
+  <!-- Right: Ticker + Topic + Micro K-Line + Share % -->
+  <rect x="278" y="94" width="540" height="260" rx="10" fill="#f8fafc" stroke="#cbd5e1" />
+  <circle cx="288" cy="117.0" r="3" fill="#059669" />
+  <rect x="296" y="108.0" width="50" height="18" rx="4" fill="#f1f5f9" stroke="#0284c766" />
+  <text x="321" y="120.0" text-anchor="middle" class="ticker" fill="#0284c7">$XDOM</text>
+  <text x="356" y="121.0" class="topic">Cross-Domain Applied AI</text>
+  <line x1="576.0" y1="117.2" x2="576.0" y2="121.1" stroke="#059669" stroke-width="1.2" /><rect x="573.4" y="119.2" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="586.5" y1="116.5" x2="586.5" y2="120.9" stroke="#059669" stroke-width="1.2" /><rect x="583.9" y="118.6" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="597.0" y1="115.7" x2="597.0" y2="120.3" stroke="#059669" stroke-width="1.2" /><rect x="594.4" y="117.7" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="607.5" y1="114.7" x2="607.5" y2="119.4" stroke="#059669" stroke-width="1.2" /><rect x="604.9" y="116.7" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="618.0" y1="107.0" x2="618.0" y2="118.4" stroke="#059669" stroke-width="1.2" /><rect x="615.4" y="108.2" width="5.2" height="8.5" rx="1" fill="#059669" />
+  <rect x="644" y="113.0" width="100" height="8" rx="4" fill="#e2e8f0" />
+  <rect x="644" y="113.0" width="96.9" height="8" rx="4" fill="#0284c7">
+    <animate attributeName="width" from="0" to="96.9" dur="0.8s" fill="freeze" />
+  </rect>
+  <text x="802" y="121.0" text-anchor="end" class="pct">31%</text>
+  <circle cx="288" cy="151.0" r="3" fill="#059669" />
+  <rect x="296" y="142.0" width="50" height="18" rx="4" fill="#f1f5f9" stroke="#05966966" />
+  <text x="321" y="154.0" text-anchor="middle" class="ticker" fill="#059669">$RSIX</text>
+  <text x="356" y="155.0" class="topic">Self-Evolving / RSI Systems</text>
+  <line x1="576.0" y1="150.9" x2="576.0" y2="155.3" stroke="#059669" stroke-width="1.2" /><rect x="573.4" y="152.9" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="586.5" y1="143.6" x2="586.5" y2="154.6" stroke="#059669" stroke-width="1.2" /><rect x="583.9" y="145.6" width="5.2" height="7.3" rx="1" fill="#059669" /><line x1="597.0" y1="143.6" x2="597.0" y2="152.9" stroke="#e11d48" stroke-width="1.2" /><rect x="594.4" y="145.6" width="5.2" height="5.6" rx="1" fill="#e11d48" /><line x1="607.5" y1="149.0" x2="607.5" y2="152.9" stroke="#059669" stroke-width="1.2" /><rect x="604.9" y="151.0" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="618.0" y1="148.0" x2="618.0" y2="152.7" stroke="#059669" stroke-width="1.2" /><rect x="615.4" y="150.0" width="5.2" height="2.2" rx="1" fill="#059669" />
+  <rect x="644" y="147.0" width="100" height="8" rx="4" fill="#e2e8f0" />
+  <rect x="644" y="147.0" width="93.8" height="8" rx="4" fill="#059669">
+    <animate attributeName="width" from="0" to="93.8" dur="0.8s" fill="freeze" />
+  </rect>
+  <text x="802" y="155.0" text-anchor="end" class="pct">30%</text>
+  <circle cx="288" cy="185.0" r="3" fill="#059669" />
+  <rect x="296" y="176.0" width="50" height="18" rx="4" fill="#f1f5f9" stroke="#d9770666" />
+  <text x="321" y="188.0" text-anchor="middle" class="ticker" fill="#d97706">$AGRL</text>
+  <text x="356" y="189.0" class="topic">Agentic RL &amp; Environments</text>
+  <line x1="576.0" y1="184.5" x2="576.0" y2="188.9" stroke="#059669" stroke-width="1.2" /><rect x="573.4" y="186.6" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="586.5" y1="184.5" x2="586.5" y2="188.4" stroke="#e11d48" stroke-width="1.2" /><rect x="583.9" y="186.6" width="5.2" height="2.2" rx="1" fill="#e11d48" /><line x1="597.0" y1="177.2" x2="597.0" y2="188.4" stroke="#059669" stroke-width="1.2" /><rect x="594.4" y="179.2" width="5.2" height="7.5" rx="1" fill="#059669" /><line x1="607.5" y1="177.2" x2="607.5" y2="186.6" stroke="#e11d48" stroke-width="1.2" /><rect x="604.9" y="179.2" width="5.2" height="5.6" rx="1" fill="#e11d48" /><line x1="618.0" y1="175.0" x2="618.0" y2="186.6" stroke="#059669" stroke-width="1.2" /><rect x="615.4" y="176.4" width="5.2" height="8.5" rx="1" fill="#059669" />
+  <rect x="644" y="181.0" width="100" height="8" rx="4" fill="#e2e8f0" />
+  <rect x="644" y="181.0" width="31.2" height="8" rx="4" fill="#d97706">
+    <animate attributeName="width" from="0" to="31.2" dur="0.8s" fill="freeze" />
+  </rect>
+  <text x="802" y="189.0" text-anchor="end" class="pct">10%</text>
+  <circle cx="288" cy="219.0" r="3" fill="#059669" />
+  <rect x="296" y="210.0" width="50" height="18" rx="4" fill="#f1f5f9" stroke="#7c3aed66" />
+  <text x="321" y="222.0" text-anchor="middle" class="ticker" fill="#7c3aed">$MAVF</text>
+  <text x="356" y="223.0" class="topic">Multi-Agent &amp; Red-Team Audit</text>
+  <line x1="576.0" y1="217.8" x2="576.0" y2="222.3" stroke="#059669" stroke-width="1.2" /><rect x="573.4" y="219.9" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="586.5" y1="217.3" x2="586.5" y2="221.6" stroke="#059669" stroke-width="1.2" /><rect x="583.9" y="219.4" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="597.0" y1="217.2" x2="597.0" y2="221.1" stroke="#059669" stroke-width="1.2" /><rect x="594.4" y="219.2" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="607.5" y1="213.6" x2="607.5" y2="220.9" stroke="#059669" stroke-width="1.2" /><rect x="604.9" y="215.6" width="5.2" height="3.6" rx="1" fill="#059669" /><line x1="618.0" y1="209.0" x2="618.0" y2="217.3" stroke="#059669" stroke-width="1.2" /><rect x="615.4" y="210.5" width="5.2" height="5.1" rx="1" fill="#059669" />
+  <rect x="644" y="215.0" width="100" height="8" rx="4" fill="#e2e8f0" />
+  <rect x="644" y="215.0" width="28.1" height="8" rx="4" fill="#7c3aed">
+    <animate attributeName="width" from="0" to="28.1" dur="0.8s" fill="freeze" />
+  </rect>
+  <text x="802" y="223.0" text-anchor="end" class="pct">9%</text>
+  <circle cx="288" cy="253.0" r="3" fill="#059669" />
+  <rect x="296" y="244.0" width="50" height="18" rx="4" fill="#f1f5f9" stroke="#e11d4866" />
+  <text x="321" y="256.0" text-anchor="middle" class="ticker" fill="#e11d48">$FLSM</text>
+  <text x="356" y="257.0" class="topic">Frozen-LLM Sequence Modeling</text>
+  <line x1="576.0" y1="251.7" x2="576.0" y2="255.9" stroke="#059669" stroke-width="1.2" /><rect x="573.4" y="253.7" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="586.5" y1="251.7" x2="586.5" y2="255.8" stroke="#e11d48" stroke-width="1.2" /><rect x="583.9" y="253.7" width="5.2" height="2.2" rx="1" fill="#e11d48" /><line x1="597.0" y1="243.7" x2="597.0" y2="255.8" stroke="#059669" stroke-width="1.2" /><rect x="594.4" y="245.7" width="5.2" height="8.3" rx="1" fill="#059669" /><line x1="607.5" y1="243.7" x2="607.5" y2="254.6" stroke="#e11d48" stroke-width="1.2" /><rect x="604.9" y="245.7" width="5.2" height="7.1" rx="1" fill="#e11d48" /><line x1="618.0" y1="244.4" x2="618.0" y2="254.6" stroke="#059669" stroke-width="1.2" /><rect x="615.4" y="246.4" width="5.2" height="6.5" rx="1" fill="#059669" />
+  <rect x="644" y="249.0" width="100" height="8" rx="4" fill="#e2e8f0" />
+  <rect x="644" y="249.0" width="25.0" height="8" rx="4" fill="#e11d48">
+    <animate attributeName="width" from="0" to="25.0" dur="0.8s" fill="freeze" />
+  </rect>
+  <text x="802" y="257.0" text-anchor="end" class="pct">8%</text>
+  <rect x="296" y="278.0" width="50" height="18" rx="4" fill="#f1f5f9" stroke="#0d948866" />
+  <text x="321" y="290.0" text-anchor="middle" class="ticker" fill="#0d9488">$RGEO</text>
+  <text x="356" y="291.0" class="topic">Retrieval &amp; Agentic Interfaces</text>
+  <line x1="576.0" y1="286.2" x2="576.0" y2="290.4" stroke="#059669" stroke-width="1.2" /><rect x="573.4" y="288.2" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="586.5" y1="286.2" x2="586.5" y2="290.1" stroke="#e11d48" stroke-width="1.2" /><rect x="583.9" y="288.2" width="5.2" height="2.2" rx="1" fill="#e11d48" /><line x1="597.0" y1="285.7" x2="597.0" y2="290.1" stroke="#059669" stroke-width="1.2" /><rect x="594.4" y="287.7" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="607.5" y1="284.8" x2="607.5" y2="289.4" stroke="#059669" stroke-width="1.2" /><rect x="604.9" y="286.9" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="618.0" y1="277.3" x2="618.0" y2="288.6" stroke="#059669" stroke-width="1.2" /><rect x="615.4" y="279.4" width="5.2" height="7.5" rx="1" fill="#059669" />
+  <rect x="644" y="283.0" width="100" height="8" rx="4" fill="#e2e8f0" />
+  <rect x="644" y="283.0" width="18.8" height="8" rx="4" fill="#0d9488">
+    <animate attributeName="width" from="0" to="18.8" dur="0.8s" fill="freeze" />
+  </rect>
+  <text x="802" y="291.0" text-anchor="end" class="pct">6%</text>
+  <circle cx="288" cy="321.0" r="3" fill="#059669" />
+  <rect x="296" y="312.0" width="50" height="18" rx="4" fill="#f1f5f9" stroke="#4f46e566" />
+  <text x="321" y="324.0" text-anchor="middle" class="ticker" fill="#4f46e5">$INFR</text>
+  <text x="356" y="325.0" class="topic">Deterministic Infra &amp; Tooling</text>
+  <line x1="576.0" y1="320.5" x2="576.0" y2="324.8" stroke="#059669" stroke-width="1.2" /><rect x="573.4" y="322.6" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="586.5" y1="320.2" x2="586.5" y2="324.3" stroke="#059669" stroke-width="1.2" /><rect x="583.9" y="322.2" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="597.0" y1="319.0" x2="597.0" y2="323.9" stroke="#059669" stroke-width="1.2" /><rect x="594.4" y="321.0" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="607.5" y1="317.5" x2="607.5" y2="322.7" stroke="#059669" stroke-width="1.2" /><rect x="604.9" y="319.5" width="5.2" height="2.2" rx="1" fill="#059669" /><line x1="618.0" y1="311.0" x2="618.0" y2="321.2" stroke="#059669" stroke-width="1.2" /><rect x="615.4" y="312.5" width="5.2" height="7.0" rx="1" fill="#059669" />
+  <rect x="644" y="317.0" width="100" height="8" rx="4" fill="#e2e8f0" />
+  <rect x="644" y="317.0" width="18.8" height="8" rx="4" fill="#4f46e5">
+    <animate attributeName="width" from="0" to="18.8" dur="0.8s" fill="freeze" />
+  </rect>
+  <text x="802" y="325.0" text-anchor="end" class="pct">6%</text>
+</svg>
